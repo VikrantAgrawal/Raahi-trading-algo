@@ -1,0 +1,24 @@
+# Micro-swing Trading Strategy Configuration
+# =============================================
+#
+# This configuration file defines parameters for the Micro-swing Strategy,
+# which aims to identify stocks with high short-term momentum.
+
+default:
+  # NIFTY 50 symbol
+  nifty50_symbol: "NSE:NIFTY 50"
+
+  # Number of days of historical data to fetch for analysis.
+  historical_data_period_days: 60
+
+  # Technical indicators to use for analysis.
+  # This is for reference, the indicators are hardcoded in the strategy for now.
+  analysis_indicators:
+    - "SMA"
+    - "EMA"
+    - "RSI"
+    - "MACD"
+    - "BollingerBands"
+
+  # Number of top stocks to select.
+  top_n: 3

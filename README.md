@@ -83,6 +83,19 @@ cd strategy/
 python survivor.py --show-config
 ```
 
+#### Running the Micro-swing Strategy
+
+This strategy identifies the top 3 bullish and bearish F&O stocks for the next 2-3 trading days.
+
+**Basic usage:**
+```bash
+cd strategy/
+python micro_swing.py
+```
+This will start a scheduler that runs the analysis every day at 3:15 PM IST.
+
+You can configure the strategy by editing `strategy/configs/micro_swing.yml`.
+
 ### 4. Available Brokers
 
 - **Fyers**: Supports REST API for historical data, quotes, and WebSocket for live data
